@@ -21,7 +21,7 @@ public:
             }
             i--;
         }
-        chars.resize(idx);
-        return chars.size();
+        
+        return idx;
     }
 };
