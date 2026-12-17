@@ -11,14 +11,13 @@ public:
                 count++;
                 i++;
             }
-            if(count==1){
-                chars[idx++]=ch;
-            }else{
-                chars[idx++]=ch;
-                string str = to_string(count);
-                for(char dig : str){
-                    chars[idx++]= dig;
-                }
+            chars[idx++]=ch;
+            if(count>1){
+
+                string s = to_string(count);
+              for(auto dig : s){
+                chars[idx++]=dig;
+              }
             }
             i--;
         }
